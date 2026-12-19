@@ -197,7 +197,7 @@ url = "https://nodejs.org/dist/v26.15.1/node-v26.15.1-darwin-x64.tar.gz"
 
 [[tools."npm:@vscode/vsce"]]
 version = "4.1.1"
-aube = { path = ".mise/locks/npm-vscode-vsce/4.1.1", digest = "sha256:522d16d2d0da59a88afaa72b0cd078b951f9bb89cd31466856ca259820a15f2d" }
+aube = { path = ".mise/locks/npm-vscode-vsce/4.1.1", digest = "sha256:3df468d60d97e869076c45923e72ce5d8241fc4cbcf9fed5da7f688f49704404" }
 backend = "npm:@vscode/vsce"
 specifiers = ["4.1.1"]
 
@@ -221,6 +221,6 @@ specifiers = ["23.1.1"]
 
 [[tools."npm:sort-package-json"]]
 version = "4.1.0"
-aube = { path = ".mise/locks/npm-sort-package-json/4.1.0", digest = "sha256:7e1478f5db8a81571be1850e928b6980e3b6f749ac1e88c70c9338d0ff39ce6c" }
+aube = { path = ".mise/locks/npm-sort-package-json/4.1.0", digest = "sha256:0893f3e24b1e399f1316672d010a7a1a3c087634ae0da99d289c4160002fa931" }
 backend = "npm:sort-package-json"
 specifiers = ["4.1.0"]
