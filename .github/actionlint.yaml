@@ -1,0 +1,13 @@
+# Skycaptain: VSCode "Open in Gitfox" Extension
+#
+# See https://rhysd.github.io/actionlint/ for usage.
+#
+# SPDX-License-Identifier: BSD-3-Clause
+#
+---
+# actionlint 1.7.12 rejects GitHub's workflow-level cache-mode key.
+# https://github.com/rhysd/actionlint/issues/762
+paths:
+  .github/workflows/scorecard.yaml:
+    ignore:
+      - unexpected key "cache-mode" for "workflow" section
