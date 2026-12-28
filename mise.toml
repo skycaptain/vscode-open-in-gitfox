@@ -14,7 +14,7 @@ node = "26.15.1"
 "npm:actions-up" = "2.1.0"
 "npm:commitlint" = "21.3.0"
 "npm:npm-check-updates" = "23.1.1"
-"npm:sort-package-json" = "4.1.0"
+"npm:sort-package-json" = "4.2.1"
 
 [settings]
 lockfile = true
