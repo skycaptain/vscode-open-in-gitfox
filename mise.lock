@@ -220,7 +220,7 @@ backend = "npm:npm-check-updates"
 specifiers = ["23.1.1"]
 
 [[tools."npm:sort-package-json"]]
-version = "4.1.0"
-aube = { path = ".mise/locks/npm-sort-package-json/4.1.0", digest = "sha256:0893f3e24b1e399f1316672d010a7a1a3c087634ae0da99d289c4160002fa931" }
+version = "4.2.1"
+aube = { path = ".mise/locks/npm-sort-package-json/4.2.1", digest = "sha256:73c8e06d0454e46cae853466ff1a886f7a0001937865ea5faee4dad710677c37" }
 backend = "npm:sort-package-json"
-specifiers = ["4.1.0"]
+specifiers = ["4.2.1"]
